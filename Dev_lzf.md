@@ -124,3 +124,25 @@
 
 #### 感想：
 感觉自己的效率还是有点低，本来今天应该完成的任务由于专注度不太够而拖到第二天，希望接下来能更专注一点，效率再高一点，毕竟PA3才是大头（完全没做过，连文档还没看过）。
+
+
+## 4.29
+### loongarch32r工具安装
+
+### 提出问题
+
+1.在安装loongarch32r工具链,使用submodule update出现的报错
+![loongarch32r工具链安装失败](https://github.com/LiZhiFeng1111111/proj241-PA_for_LA/assets/132964016/4b54dc4c-feca-494d-a4eb-a0313007bec3)
+
+### 解决问题
+1.进入子模块目录src/1a32r-Linux。
+
+2.运行以下命令以重置子模块到远程仓库的master分支: 
+git reset--hard origin
+
+3.返回到主项目目录。运行以下命令以添加子模块更改并提交:
+git add src/la32r-Linux
+git commitm"Update submodule:src/la32r-Linux"
+
+4.运行以下命令以更新子模块:
+git submodule update --init-recursive
