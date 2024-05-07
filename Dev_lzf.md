@@ -36,7 +36,7 @@
 
 
 #### 提出问题：
-    虽然师兄说git pull orgin main 是用于更新当前所处分支的状态,但我的想表达的意思就是图上文字所描述的。所义这部分文字的正确性有待商榷。
+  虽然师兄说git pull orgin main 是用于更新当前所处分支的状态,但我的想表达的意思就是图上文字所描述的。所义这部分文字的正确性有待商榷。
 
 ![git命令](https://github.com/LiZhiFeng1111111/proj241-PA_for_LA/assets/132964016/4c6834ab-7cdf-4c91-bfc9-18fcfc9f3e54)
 
