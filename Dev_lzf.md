@@ -374,3 +374,14 @@
    有编写完成，以下是文档链接：https://ebsidb6m9g.feishu.cn/wiki/WdsDwlEcqiMEMzkrKOjcfjdDnKd?from=from_copylink
 #### 感想：
    最近效率有点低,本来今天要完成任务估计要拖到明天了，有点难受，但是写这个文档还是学到东西的。
+
+## 5.18
+### 初次探索PA3.1
+
+#### 提出问题：
+   今天在尝试写pa3的开始就遇到问题，还没正式写代码就开始debug，啊这。我在Nanos-lite下跑loongarch32r-nemu，原本正确的现象应该是输出Nanos-lite的logo.txt然后输出Hello World!' from Nanos-lite和buil time等信息，但是却出现了访问了内存错误的问题，通过gpt显示这段内存不在我可以访问的区间，通过debug发现出现错误的地方是在jirl指令处，仔细看这条指令的实现应该没有什么问题，毕竟通过difftest的测试。但是显示我内存访问出错这是真实存在的问题，这到底是实验的一部分还是我指令出问题了呢，在思考中。
+![image](https://github.com/LiZhiFeng1111111/proj241-PA_for_LA/assets/132964016/f036427e-d288-458f-b1b6-c871083b4ef8)
+
+
+#### 感想：
+   刚开始pa3就进入debug，真崩不住了，不过可能应该是之前的指令写的有点遐思diffitest没有检测出来，但是细想一下应该不可能啊，简直匪夷所思，这难道是实验的一部分？ 
