@@ -465,3 +465,16 @@
 
 #### 感谢：
    好好休息，准备开肝，距离比赛结束还有5天。
+
+## 5.26
+#### 编写文档
+
+#### 完成任务：
+    1.通过阅读源码和文档编写完成了loader实现的过程，以下是文档链接：
+    https://ebsidb6m9g.feishu.cn/wiki/BPz6w1Ay1iZ3B3ko6IwcseU9nRb?from=from_copylink
+    2.通过阅读文档和makefile编写了游戏分析的过程，但是这个过程还不是很清晰，需要再捋一捋。以下是文档链接：
+    https://ebsidb6m9g.feishu.cn/wiki/W7Jjwoydiiau7Kkj2W4ccqBRnVe?from=from_copylink
+
+#### 感想：
+   今天心情很郁闷，但完成了两篇文档的编写，使得心情好一点了，距离比赛结束还有4天，专注自己吧。
+     
