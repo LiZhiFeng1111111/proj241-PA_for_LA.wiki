@@ -478,3 +478,16 @@
 #### 感想：
    今天心情很郁闷，但完成了两篇文档的编写，使得心情好一点了，距离比赛结束还有4天，专注自己吧。
      
+## 5.27
+### 编写文档
+
+#### 完成任务：
+   1. 编写完成分析游戏运行到nemu上的过程，以下是文档链接：
+   https://ebsidb6m9g.feishu.cn/wiki/W7Jjwoydiiau7Kkj2W4ccqBRnVe?from=from_copylink
+   2. 编写完成Nanos-lite启动过程分析，以下是文档链接：
+   https://ebsidb6m9g.feishu.cn/wiki/Wt88wvqe2iuAoCkyW1uca6TXnod?from=from_copylink
+
+#### 感谢：
+   距离比赛结束还有3天。
+   
+    
