@@ -487,7 +487,7 @@
    2. 编写完成Nanos-lite启动过程分析，以下是文档链接：
    https://ebsidb6m9g.feishu.cn/wiki/Wt88wvqe2iuAoCkyW1uca6TXnod?from=from_copylink
 
-#### 感谢：
+#### 感想：
    距离比赛结束还有3天。
    
     
