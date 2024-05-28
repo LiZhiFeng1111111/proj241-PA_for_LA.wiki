@@ -490,4 +490,17 @@
 #### 感想：
    距离比赛结束还有3天。
    
-    
+## 5.28
+### 编写文档
+
+#### 完成任务：
+   1. 初步简略编写git协同开发流程文档，以下是文档链接：
+   https://ebsidb6m9g.feishu.cn/wiki/PkEswzWG4iTOYOkiWq0cFuEgnUd?from=from_copylink 
+   2. 编写第二版初赛阶段性总结报告，以下是文档链接:
+   https://ebsidb6m9g.feishu.cn/wiki/WA96wW2LKiFTTCkyzwucVBwWnxb?from=from_copylink
+
+#### 感想：
+   距离比赛结束还有2天，开冲。
+   
+   
+   
