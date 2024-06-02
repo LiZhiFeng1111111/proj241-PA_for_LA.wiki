@@ -540,3 +540,20 @@
 
 #### 感想：
    时光荏苒，转眼明天就是初赛结束，心情比较复杂。
+
+
+
+##初赛笔记
+
+###IOE的外设实现
+   链接：https://ebsidb6m9g.feishu.cn/wiki/WdsDwlEcqiMEMzkrKOjcfjdDnKd?from=from_copylink
+
+###基于AM裸机的运行过程分析
+   链接：https://ebsidb6m9g.feishu.cn/wiki/CmANwfLV4ipZnWkNtCzcYFffn9f?from=from_copylink
+
+###Git 多人远程协作流程
+   链接：https://ebsidb6m9g.feishu.cn/wiki/Xt6iwOWtciSg76kIVZDc6SSsn7e?from=from_copylink
+
+###
+
+
