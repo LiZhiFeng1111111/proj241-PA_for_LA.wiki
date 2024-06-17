@@ -626,4 +626,4 @@
 
 #### 生活中的意外：
   1.今天考完试后，准备好好干会活，结果电脑寄了。。。。。还得等考完试出去修。
-  ![_cgi-bin_mmwebwx-bin_webwxgetmsgimg__ MsgID=4055823462461230754 skey=@crypt_4b100674_cc6f2f2232f18ade68aaa2213604c913 mmweb_appid=wx_webfilehelper](https://github.com/LiZhiFeng1111111/proj241-PA_for_LA/assets/132964016/78b1ce63-f88f-4767-8209-971359fec753)
+
