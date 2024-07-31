@@ -864,7 +864,7 @@
 #### 所做任务
    1. 编写完成阶段性总结报告：https://ebsidb6m9g.feishu.cn/wiki/X9qVwrkUPiHlbAkoFhTcWycsnZi?from=from_copylink
    2. 研究PA4.1的Busy-box编译错误的问题。 
-   3. 总结git处理冲突的问题,文档：https://ebsidb6m9g.feishu.cn/wiki/RzbRwoO7mihufPkavkHcclTpnmh?from=from_copylink
+   3. 总结git处理冲突的问题文档：https://ebsidb6m9g.feishu.cn/wiki/RzbRwoO7mihufPkavkHcclTpnmh?from=from_copylink
 #### 感想
    今天由于处理git冲突问题又把师兄给整红了。反省一波，每次处理完冲突都不把问题记录下来的坏毛病是该改了。三个月还不会处理冲突这谁受得了啊！
 #### 花费事件
