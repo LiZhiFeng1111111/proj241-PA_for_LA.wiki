@@ -862,7 +862,7 @@
 ### 多道程序
 
 #### 所做任务
-   1. 编写完成阶段性总结报告。
+   1. 编写完成阶段性总结报告：https://ebsidb6m9g.feishu.cn/wiki/X9qVwrkUPiHlbAkoFhTcWycsnZi?from=from_copylink
    2. 研究PA4.1的Busy-box编译错误的问题。 
    3. 总结git处理冲突的问题,文档：https://ebsidb6m9g.feishu.cn/wiki/RzbRwoO7mihufPkavkHcclTpnmh?from=from_copylink
 #### 感想
