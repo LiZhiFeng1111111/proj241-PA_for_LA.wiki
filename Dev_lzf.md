@@ -883,8 +883,8 @@
 ### Busy-box编译报错
 
 #### 所做任务
-   1. 分析Busy-box编译错误原因并实施解决方案但仍未解决，将尝试细节过程记录在文档中: https://ebsidb6m9g.feishu.cn/wiki/Xx6dwy5Ujih9KIkv1c4cSx4lnEe? 
-        from=from_copylink
+   1. 分析Busy-box编译错误原因并实施解决方案但仍未解决，将尝试细节过程记录在文档中: 
+      https://ebsidb6m9g.feishu.cn/wiki/Xx6dwy5Ujih9KIkv1c4cSx4lnEe?from=from_copylink
    2. 学习cache(高速缓存)的内容。
 #### 花费时间
    6小时
