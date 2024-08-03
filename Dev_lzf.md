@@ -888,3 +888,15 @@
    2. 学习cache(高速缓存)的内容。
 #### 花费时间
    6小时
+
+## 8.3
+### 学习cache && Busy-box编译报错
+
+#### 所做任务
+   1. 学习cache的内容并编写笔记: https://ebsidb6m9g.feishu.cn/wiki/Q2OWwYPmniobY9kJ3BlcN2HCn6g?from=from_copylink
+   2. 尝试解决Busy-box编译报错问题。
+#### 感想
+   Busy-box编译错误最终能定位到是la32r工具链缺少libm和librt库导致的错误(就是系统中没有la32r的这两个库)，但我去la32r-chaintools官网查看issue时却没有人提出这两 
+   个库缺少导致的问题，思考了半天仍然无法解决。最终决定把时间花在cache的学习中。
+#### 花费时间
+   5个小时(临时有事)
