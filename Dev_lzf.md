@@ -900,3 +900,12 @@
    个库缺少导致的问题，思考了半天仍然无法解决。最终决定把时间花在cache的学习中。
 #### 花费时间
    5个小时(临时有事)
+
+## 8.4
+### 学习cache && Busy-box编译报错
+
+#### 所做任务
+   1. 学习cache的内容并编写笔记: https://ebsidb6m9g.feishu.cn/wiki/Q2OWwYPmniobY9kJ3BlcN2HCn6g?from=from_copylink
+   2. 仍在解决Busy-box编译报错问题，并更新分析文档:https://ebsidb6m9g.feishu.cn/wiki/Xx6dwy5Ujih9KIkv1c4cSx4lnEe?from=from_copylink
+#### 花费时间
+   5个小时
