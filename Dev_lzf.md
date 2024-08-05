@@ -909,3 +909,13 @@
    2. 仍在解决Busy-box编译报错问题，并更新分析文档:https://ebsidb6m9g.feishu.cn/wiki/Xx6dwy5Ujih9KIkv1c4cSx4lnEe?from=from_copylink
 #### 花费时间
    5个小时
+
+## 8.5
+### 学习cache && 思考快照
+
+#### 所做任务
+   1. 尝试解决busy-box的编译报错。
+   2. 思考快照。
+   3. 学习cache的映射方式并记录笔记。
+#### 花费时间
+    6个小时
